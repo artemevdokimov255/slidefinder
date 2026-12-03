@@ -2,6 +2,10 @@
 
 **Find any slide in your PowerPoint files by describing it.**
 
+<p align="center"><img src="docs/demo.gif" alt="Typing 'DNA with a molecule on a linker' into SlideFinder finds the matching slide among thousands and opens it in PowerPoint" width="600"></p>
+
+**[⬇ Download the latest release](../../releases/latest)** · Windows 10/11 + desktop PowerPoint · free & open source (MIT)
+
 You type something like *"timeline with milestones"*, *"bar chart comparing three products"*, or *"workflow diagram with beads and washing steps"*. SlideFinder shows thumbnails of matching slides from all your decks. Click one to open it in PowerPoint at that slide, or insert it straight into the deck you're working on.
 
 SlideFinder runs on your own PC. It keeps itself up to date every night, and it never changes your PowerPoint files.
